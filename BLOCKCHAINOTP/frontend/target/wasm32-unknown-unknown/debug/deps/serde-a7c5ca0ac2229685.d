@@ -1,0 +1,14 @@
+D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\deps\serde-a7c5ca0ac2229685.d: C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\build\serde-1547bfa23f1f975c\out/private.rs
+
+D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\deps\libserde-a7c5ca0ac2229685.rlib: C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\build\serde-1547bfa23f1f975c\out/private.rs
+
+D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\deps\libserde-a7c5ca0ac2229685.rmeta: C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\build\serde-1547bfa23f1f975c\out/private.rs
+
+C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\RMT\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+D:\blockchain-otp\BLOCKCHAINOTP\frontend\target\wasm32-unknown-unknown\debug\build\serde-1547bfa23f1f975c\out/private.rs:
+
+# env-dep:OUT_DIR=D:\\blockchain-otp\\BLOCKCHAINOTP\\frontend\\target\\wasm32-unknown-unknown\\debug\\build\\serde-1547bfa23f1f975c\\out
